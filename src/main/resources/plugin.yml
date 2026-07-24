@@ -1,0 +1,13 @@
+name: EzzBosses
+version: '${project.version}'
+main: qcloudoff.ezzbosses.EzzBosses
+api-version: '1.16'
+authors: [qcloudoff]
+softdepend: [PlaceholderAPI]
+commands:
+  boss:
+    permission: ezzbosses.admin
+    aliases: [bosses]
+permissions:
+  ezzbosses.admin:
+    default: op

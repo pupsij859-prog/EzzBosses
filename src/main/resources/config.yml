@@ -1,0 +1,127 @@
+settings:
+  location:
+    world: pvp
+    x: -8
+    y: 11
+    z: -4
+  spawn: 18000
+  despawn-time: 1200
+  bossbar:
+    enable: true
+    string: '&fМонстр %bossname% &fЗдоровье: &x&F&C&3&C&3&C%health% ❤ &7(/warp pvp)'
+    color: WHITE
+    style: SOLID
+ 
+    dmg:
+      none: "-"
+      text: "%dmg%"
+bosses:
+  boss1:
+    name: '&e&kqq &x&F&C&D&0&3&CП&x&F&C&C&F&3&Aо&x&F&C&C&E&3&8в&x&F&D&C&D&3&6е&x&F&D&C&C&3&4л&x&F&D&C&B&3&2и&x&F&D&C&A&3&0т&x&F&D&C&9&2&Eе&x&F&E&C&9&2&Bл&x&F&E&C&8&2&9ь &x&F&E&C&6&2&5о&x&F&E&C&5&2&3г&x&F&F&C&4&2&1н&x&F&F&C&3&1&Fе&x&F&F&C&2&1&Dй &e&kqq'
+    type: BLAZE
+    health: 1500
+    damage: 29
+    reward1:
+      - p give %player% 500
+      - eco give %player% 12500
+    reward2:
+      - p give %player% 300
+      - eco give %player% 7500
+    reward3:
+      - p give %player% 100
+      - eco give %player% 2500
+    potion:
+      - FIRE_RESISTANCE;1
+      - SPEED;2
+  boss2:
+    name: '&c&kqq &x&F&C&3&C&3&CА&x&F&C&3&A&3&Aр&x&F&C&3&8&3&8х&x&F&D&3&6&3&6и&x&F&D&3&4&3&4д&x&F&D&3&2&3&2е&x&F&D&3&0&3&0м&x&F&D&2&E&2&Eо&x&F&E&2&B&2&Bн &x&F&E&2&7&2&7В&x&F&E&2&5&2&5е&x&F&E&2&3&2&3к&x&F&F&2&1&2&1т&x&F&F&1&F&1&Fо&x&F&F&1&D&1&Dр &c&kqq'
+    type: EVOKER
+    health: 4321
+    damage: 74
+    reward1:
+      - p give %player% 902
+      - eco give %player% 18500
+    reward2:
+      - p give %player% 500
+      - eco give %player% 10000
+    reward3:
+      - p give %player% 200
+      - eco give %player% 5000
+    potion:
+      - FIRE_RESISTANCE;1
+      - SPEED;2
+  boss3:
+    name: '&a&kqq &x&3&C&F&C&5&9З&x&3&8&F&C&5&3а&x&3&4&F&D&4&Eх&x&3&0&F&D&4&8в&x&2&D&F&E&4&3а&x&2&9&F&E&3&Dт&x&2&5&F&E&3&7ч&x&2&1&F&F&3&2и&x&1&D&F&F&2&Cк &a&kqq'
+    type: SLIME
+    health: 1300
+    damage: 61
+    reward1:
+      - p give %player% 234
+      - eco give %player% 12000
+    reward2:
+      - p give %player% 150
+      - eco give %player% 6000
+    reward3:
+      - p give %player% 50
+      - eco give %player% 2000
+    potion:
+      - FIRE_RESISTANCE;1
+  boss4:
+    name: '&9&kqq &x&3&C&9&F&F&CГ&x&3&8&9&8&F&Cр&x&3&3&9&0&F&Dо&x&2&F&8&9&F&Dм&x&2&A&8&2&F&Eи&x&2&6&7&B&F&Eл&x&2&1&7&3&F&Fу&x&1&D&6&C&F&Fс &9&k99'
+    type: MAGMA_CUBE
+    health: 2000
+    damage: 35
+    reward1:
+      - p give %player% 100
+      - eco give %player% 30000
+    reward2:
+      - p give %player% 50
+      - eco give %player% 15000
+    reward3:
+      - p give %player% 20
+      - eco give %player% 5000
+    potion:
+      - FIRE_RESISTANCE;1
+      - SPEED;2
+message:
+  prefix: '&x&F&C&8&2&3&C▶ &fКровожадный монстр'
+  perms: '%prefix% &fУ вас &6недостаточно &fправ'
+  reload: '%prefix% &fКонфигурация &6перезагружена'
+  save-location: '%prefix% &fТочка спавна боссов установлена'
+  no-location: '%prefix% &fЛокация не устоновлена для спавна босса'
+  boss-is-death: '%prefix% &fВ данный момент босс мёртв!'
+  boss-is-spawn: '%prefix% &fВ данный момент есть живой босс: %bossname%'
+  boss-teleport: '%prefix% &fТелепортация к боссу: %bossname%'
+  boss-kill: '%prefix% &fБосс &6%bossname% &fбыл убит!'
+  boss-despawn: '%prefix% &fБосс %bossname% &fисчез, так как не был побеждён вовремя!'
+  help:
+    - ''
+    - '     %prefix% '
+    - ''
+    - '  &fЗаспавнить босса: &6/bosses spawn'
+    - '  &fУстоновить точку спавна: &6/boss setbosslocation'
+    - '  &fУбить босса: &6/bosses kill'
+    - '  &fТелепортироваться к боссу: &6/bosses tp'
+    - '  &fПерезагрузить конфиг: &6/boss reload'
+    - ''
+  boss-spawn:
+    - ''
+    - '     %prefix%'
+    - ''
+    - '&r  &x&F&C&8&2&3&C╔ &fПшш... Появился новый босс!'
+    - '&r  &x&F&C&8&2&3&C║ &fБосс &x&F&C&8&2&3&C%bossname% &fздоровье: &c%health% ❤'
+    - '&r  &x&F&C&8&2&3&C║ &fСкорее &x&F&C&8&2&3&Cпобеди &fего и собери награды! '
+    - '&r  &x&F&C&8&2&3&C╚ &fОн появился на арене смерти &x&F&C&8&2&3&C/&x&F&C&8&3&3&8w&x&F&D&8&4&3&4a&x&F&D&8&5&3&0r&x&F&E&8&7&2&Dp &x&F&E&8&9&2&5p&x&F&F&8&A&2&1v&x&F&F&8&B&1&Dp '
+    - ''
+  boss-death:
+    - ''
+    - '     %prefix%'
+    - ''
+    - '&r  &x&F&C&8&2&3&C╔ &fПобеда! Босс %bossname% &fубит!'
+    - '&r  &x&F&C&8&2&3&C║ &fТоп по урону:'
+    - '&r  &x&F&C&8&2&3&C║ &7#1. %top1% &7- %dmg1% &fурона'
+    - '&r  &x&F&C&8&2&3&C║ &7#2. %top2% &7- %dmg2% &fурона'
+    - '&r  &x&F&C&8&2&3&C║ &7#3. %top3% &7- %dmg3% &fурона'
+    - '&r  &x&F&C&8&2&3&C║'
+    - '&r  &x&F&C&8&2&3&C╚ &fСледующий босс &x&F&C&8&2&3&Cпоявится &fчерез &x&F&C&8&2&3&C4 &x&F&C&8&3&3&8ч&x&F&D&8&4&3&6а&x&F&D&8&4&3&4с&x&F&D&8&5&3&2о&x&F&D&8&5&3&0в &x&F&E&8&7&2&D5&x&F&E&8&7&2&B9 &x&F&E&8&8&2&7м&x&F&E&8&9&2&5и&x&F&E&8&9&2&3н&x&F&F&8&A&2&1у&x&F&F&8&A&1&Fт&x&F&F&8&B&1&D. '
+    - ''
